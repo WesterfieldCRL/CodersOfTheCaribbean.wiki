@@ -9,6 +9,6 @@ Welcome to the CodersOfTheCaribbean wiki!
 |Will   |Billing           |A couple      |
 
 
-## Links:
+## Links
 - [Trello](https://trello.com/b/fuUffrBv/software-engineering)
 - [Repo](https://github.com/WesterfieldCRL/CodersOfTheCaribbean/)
