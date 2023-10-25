@@ -5,7 +5,7 @@ Welcome to the CodersOfTheCaribbean wiki!
 | Users | Major Role | Assigned Use Cases | Hours Worked | Hours(Meetings) |
 |------:|------------|--------------------|--------------|-----------------|
 |Wesley Anastasi|Guest Login|             |              |                 |
-|Alex Baratta|All UI       |              |              |                 |
+|Alex Baratta|All UI       |All Use Cases|              |                 |
 |Will Lindner|Billing       |              |              |                 |
 |Cameron Armijo|Reservations       |              |              |                 |
 |Carter Collins|           |              |              |                 |
