@@ -6,7 +6,7 @@ Welcome to the CodersOfTheCaribbean wiki!
 |------:|------------|--------------------|--------------|-----------------|
 |Wesley Anastasi|Guest Login|             |              |                 |
 |Alex Baratta|All UI       |              |              |                 |
-|Will Linder|Billing       |              |              |                 |
+|Will Lindner|Billing       |              |              |                 |
 |Cameron Armijo|Reservations       |              |              |                 |
 |Carter Collins|           |              |              |                 |
 
