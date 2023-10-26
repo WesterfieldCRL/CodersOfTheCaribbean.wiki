@@ -8,7 +8,7 @@ Welcome to the CodersOfTheCaribbean wiki!
 |Alex Baratta|All UI       |All Use Cases|26 Hours|                 
 |Will Lindner|Billing       |              |              |
 |Cameron Armijo|Reservations       |MakeReservation, CancelReservation, Password Reset               |20 Hours          |
-|Carter Collins|           |              |              |
+|Carter Collins|   Very sick    |              |              |
 
 ## Links
 - [Trello](https://trello.com/b/fuUffrBv/software-engineering)
