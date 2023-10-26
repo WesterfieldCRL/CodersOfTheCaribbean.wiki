@@ -5,7 +5,7 @@ Welcome to the CodersOfTheCaribbean wiki!
 | Users | Major Role | Assigned Use Cases | Hours Worked |
 |------:|------------|--------------------|--------------|
 |Wesley Anastasi|Quality Assurance Engineer| Login, createAccount, Room Availability Check| 38 Hours |
-|Alex Baratta|All UI       |All Use Cases|              |                 
+|Alex Baratta|All UI       |All Use Cases|26 Hours|                 
 |Will Lindner|Billing       |              |              |
 |Cameron Armijo|Reservations       |MakeReservation, CancelReservation, Password Reset               |20 Hours          |
 |Carter Collins|           |              |              |
