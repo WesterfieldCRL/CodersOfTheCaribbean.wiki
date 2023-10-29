@@ -14,6 +14,5 @@ Welcome to the CodersOfTheCaribbean wiki!
 - [Trello](https://trello.com/b/fuUffrBv/software-engineering)
 - [Repo](https://github.com/WesterfieldCRL/CodersOfTheCaribbean/)
 
+[Iteration 2.pdf](https://github.com/WesterfieldCRL/CodersOfTheCaribbean/files/13197084/Iteration.2.pdf)
 
--temp
-[Iteration 2.pdf](https://github.com/WesterfieldCRL/CodersOfTheCaribbean/files/13197064/Iteration.2.pdf)
