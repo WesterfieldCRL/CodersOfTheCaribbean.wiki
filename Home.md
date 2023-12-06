@@ -24,9 +24,16 @@ Welcome to the CodersOfTheCaribbean wiki!
 
 https://github.com/WesterfieldCRL/CodersOfTheCaribbean/assets/99061349/076a4f51-6d56-4a18-ba71-fc5cb6ad45f9
 
-## Travel Agent, Cruise Display, Modify Room, UI - Alex Baratta
+## <Write use cases here> - Will Lindner
 
-https://github.com/WesterfieldCRL/CodersOfTheCaribbean/assets/99061349/22e14671-bda5-4262-ad90-6e95274bf305
+## <Write use cases here> - Cameron Armijo
+
+## <Write use cases here> - Alex Baratta
+
+## <Write use cases here> - Wesley Anastasi
+
+## <Write use cases here> - Carter Collins
+
 
 
 
