@@ -13,6 +13,10 @@ Welcome to the CodersOfTheCaribbean wiki!
 ## Links
 - [Trello](https://trello.com/b/fuUffrBv/software-engineering)
 - [Repo](https://github.com/WesterfieldCRL/CodersOfTheCaribbean/)
+- [Installation Guide](https://docs.google.com/document/d/1Exy3Zufw_TXfV11PBDvEuH6QtapQJyeX75kBD-cglpk/edit)
+- [User Manual](https://docs.google.com/document/d/109AiKPiexwhGrktbK38vQ28X6AUQXk8tb3S30c24SLc/edit)
+- [Contribution Doc](https://docs.google.com/document/d/12lZEUCH9JwQrSruke96NvC9Hu13k4dLDT2M3XbBVodI/edit)
+- [Meeting Log](https://docs.google.com/document/d/1EKgdvDpg5muCp5eZ6S5hoVs_nvLbY1xZnUqAmzfiQ0E/edit)
 
 [Iteration 2.pdf](https://github.com/WesterfieldCRL/CodersOfTheCaribbean/files/13197084/Iteration.2.pdf)
 
