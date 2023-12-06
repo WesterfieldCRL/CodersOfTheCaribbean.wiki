@@ -18,12 +18,9 @@ Welcome to the CodersOfTheCaribbean wiki!
 - [Contribution Doc](https://docs.google.com/document/d/12lZEUCH9JwQrSruke96NvC9Hu13k4dLDT2M3XbBVodI/edit)
 - [Meeting Log](https://docs.google.com/document/d/1EKgdvDpg5muCp5eZ6S5hoVs_nvLbY1xZnUqAmzfiQ0E/edit)
 
-[Iteration 2.pdf](https://github.com/WesterfieldCRL/CodersOfTheCaribbean/files/13197084/Iteration.2.pdf)
 [Iteration 3](https://docs.google.com/document/d/1vOCqqCNz79U3xbED1HkHGPtw78zUxL5xMFzDr-BuSkA/edit)
 
 ## Videos
-
-https://github.com/WesterfieldCRL/CodersOfTheCaribbean/assets/99061349/076a4f51-6d56-4a18-ba71-fc5cb6ad45f9
 
 ## <Write use cases here> - Will Lindner
 
