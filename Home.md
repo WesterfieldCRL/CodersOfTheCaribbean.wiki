@@ -33,7 +33,7 @@ https://github.com/WesterfieldCRL/CodersOfTheCaribbean/assets/99061349/076a4f51-
 
 https://github.com/WesterfieldCRL/CodersOfTheCaribbean/assets/99061349/aee2295a-1f62-42ac-96c9-6237312b8994
 
-## <Login System, Guest Registration, Room Availability Check, Travel Agent Registration, Password Reset, Profile Management> - Wesley Anastasi
+## Login System, Guest Registration, Room Availability Check, Travel Agent Registration, Password Reset, Profile Management - Wesley Anastasi
 
 https://github.com/WesterfieldCRL/CodersOfTheCaribbean/assets/35206122/bedeec5d-0ff9-4cb2-8d36-013df1f93406
 
