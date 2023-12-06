@@ -8,7 +8,7 @@ Welcome to the CodersOfTheCaribbean wiki!
 |Alex Baratta|Design Engineer       |Travel agent, Room modification, Cruise Room Display, UI |26 Hours|                 
 |Will Lindner|Billing, Testing       | BillingSummary, fillBilling             | 10 Hours             |
 |Cameron Armijo|Reservations       |MakeReservation, CancelReservation, Password Reset               |20 Hours          |
-|Carter Collins|    Project Librarian    |       Cruise, Room, Travel-Path       |      19 Hours        |
+|Carter Collins|    Project Librarian    |       Cruise, Room, Check-In/Out     |      25 Hours        |
 
 ## Links
 - [Trello](https://trello.com/b/fuUffrBv/software-engineering)
