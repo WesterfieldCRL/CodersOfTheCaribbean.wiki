@@ -17,8 +17,7 @@ Welcome to the CodersOfTheCaribbean wiki!
 - [User Manual](https://docs.google.com/document/d/109AiKPiexwhGrktbK38vQ28X6AUQXk8tb3S30c24SLc/edit)
 - [Contribution Doc](https://docs.google.com/document/d/12lZEUCH9JwQrSruke96NvC9Hu13k4dLDT2M3XbBVodI/edit)
 - [Meeting Log](https://docs.google.com/document/d/1EKgdvDpg5muCp5eZ6S5hoVs_nvLbY1xZnUqAmzfiQ0E/edit)
-
-[Iteration 3](https://docs.google.com/document/d/1vOCqqCNz79U3xbED1HkHGPtw78zUxL5xMFzDr-BuSkA/edit)
+- [Iteration 3](https://docs.google.com/document/d/1vOCqqCNz79U3xbED1HkHGPtw78zUxL5xMFzDr-BuSkA/edit)
 
 ## Videos
 
