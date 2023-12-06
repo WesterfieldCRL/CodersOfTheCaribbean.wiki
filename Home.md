@@ -29,7 +29,9 @@ https://github.com/WesterfieldCRL/CodersOfTheCaribbean/assets/99061349/076a4f51-
 
 ## <Write use cases here> - Cameron Armijo
 
-## Modify Rooms, Travel Agent Account Modification, Travel Agent Make Reservation - Alex Baratta
+## Modify Rooms, Travel Agent Account Modification, Travel Agent Reservation - Alex Baratta
+
+https://github.com/WesterfieldCRL/CodersOfTheCaribbean/assets/99061349/aee2295a-1f62-42ac-96c9-6237312b8994
 
 ## <Write use cases here> - Wesley Anastasi
 
