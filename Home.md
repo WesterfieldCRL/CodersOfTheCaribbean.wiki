@@ -33,7 +33,7 @@ https://github.com/WesterfieldCRL/CodersOfTheCaribbean/assets/99061349/076a4f51-
 
 ## <Write use cases here> - Wesley Anastasi
 
-## <Add Room, Check-In, Check-Out> - Carter Collins
+## Add Room, Check-In, Check-Out - Carter Collins
 
 
 
