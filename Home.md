@@ -7,7 +7,7 @@ Welcome to the CodersOfTheCaribbean wiki!
 |Wesley Anastasi|Quality Assurance Engineer|Login System, Guest Registration, Room Availability Check, Travel Agent Registration, Password Reset| 75 Hours |
 |Alex Baratta|Design Engineer       | Modify Rooms, Travel Agent Account Modification, Travel Agent Reservation, UI |85 Hours|                 
 |Will Lindner|Billing, Testing       | BillingSummary, fillBilling             | 10 Hours             |
-|Cameron Armijo|Requirements Engineer       |MakeReservation, CancelReservation, Password Reset               |20 Hours          |
+|Cameron Armijo|Requirements Engineer       |MakeReservation, CancelReservation, Password Reset               |25 Hours          |
 |Carter Collins|    Project Librarian    |       Cruise, Room, Check-In/Out     |      25 Hours        |
 
 ## Links
