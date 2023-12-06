@@ -33,6 +33,8 @@ https://github.com/WesterfieldCRL/CodersOfTheCaribbean/assets/99061349/aee2295a-
 
 ## Login System, Guest Registration, Room Availability Check, Travel Agent Registration, Password Reset - Wesley Anastasi
 
+Uploading 2023-12-05 20-57-32.mov…
+
 ## Add Room, Check-In, Check-Out - Carter Collins
 
 
