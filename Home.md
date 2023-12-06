@@ -23,7 +23,9 @@ Welcome to the CodersOfTheCaribbean wiki!
 
 ## <Write use cases here> - Will Lindner
 
-## <Write use cases here> - Cameron Armijo
+## Make Reservation, Modify Reservation, Cancel Reservation - Cameron Armijo
+
+https://github.com/WesterfieldCRL/CodersOfTheCaribbean/assets/143683461/66b8efbf-6ed8-446a-bbd6-dc126a0380e1
 
 ## Modify Rooms, Modify Travel Agent, Travel Agent Reservation - Alex Baratta
 
