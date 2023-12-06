@@ -4,7 +4,7 @@ Welcome to the CodersOfTheCaribbean wiki!
 ## Roles And Responsibilities
 | Users | Major Role | Assigned Use Cases | Hours Worked |
 |------:|------------|--------------------|--------------|
-|Wesley Anastasi|Quality Assurance Engineer|Login System, Guest Registration, Room Availability Check, Travel Agent Registration, Password Reset, Profile Management| 75 Hours |
+|Wesley Anastasi|Quality Assurance Engineer|Login System, Guest Registration, Room Availability Check, Travel Agent Registration, Password Reset| 75 Hours |
 |Alex Baratta|Design Engineer       | Modify Rooms, Travel Agent Account Modification, Travel Agent Reservation, UI |85 Hours|                 
 |Will Lindner|Billing, Testing       | BillingSummary, fillBilling             | 10 Hours             |
 |Cameron Armijo|Reservations       |MakeReservation, CancelReservation, Password Reset               |20 Hours          |
@@ -31,9 +31,7 @@ https://github.com/WesterfieldCRL/CodersOfTheCaribbean/assets/143683461/66b8efbf
 
 https://github.com/WesterfieldCRL/CodersOfTheCaribbean/assets/99061349/aee2295a-1f62-42ac-96c9-6237312b8994
 
-## Login System, Guest Registration, Room Availability Check, Travel Agent Registration, Password Reset, Profile Management - Wesley Anastasi
-
-https://github.com/WesterfieldCRL/CodersOfTheCaribbean/assets/35206122/bedeec5d-0ff9-4cb2-8d36-013df1f93406
+## Login System, Guest Registration, Room Availability Check, Travel Agent Registration, Password Reset - Wesley Anastasi
 
 ## Add Room, Check-In, Check-Out - Carter Collins
 
