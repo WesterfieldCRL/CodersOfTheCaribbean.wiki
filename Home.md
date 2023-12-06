@@ -4,7 +4,7 @@ Welcome to the CodersOfTheCaribbean wiki!
 ## Roles And Responsibilities
 | Users | Major Role | Assigned Use Cases | Hours Worked |
 |------:|------------|--------------------|--------------|
-|Wesley Anastasi|Login System, Guest Registration, Room Availability Check, Travel Agent Registration, Password Reset, Profile Management| 75 Hours |
+|Wesley Anastasi|Quality Assurance Engineer|Login System, Guest Registration, Room Availability Check, Travel Agent Registration, Password Reset, Profile Management| 75 Hours |
 |Alex Baratta|Design Engineer       | Modify Rooms, Travel Agent Account Modification, Travel Agent Reservation, UI |85 Hours|                 
 |Will Lindner|Billing, Testing       | BillingSummary, fillBilling             | 10 Hours             |
 |Cameron Armijo|Reservations       |MakeReservation, CancelReservation, Password Reset               |20 Hours          |
