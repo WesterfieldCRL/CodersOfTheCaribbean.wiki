@@ -35,6 +35,8 @@ https://github.com/WesterfieldCRL/CodersOfTheCaribbean/assets/99061349/aee2295a-
 
 https://github.com/WesterfieldCRL/CodersOfTheCaribbean/assets/35206122/33d02d13-4865-48b7-a275-aa23c08eaf21
 
+[Alternate Link](https://www.youtube.com/watch?v=d--BFjiYzG4)
+
 ## Add Room, Check-In, Check-Out - Carter Collins
 
 
