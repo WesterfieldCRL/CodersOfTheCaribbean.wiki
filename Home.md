@@ -19,6 +19,7 @@ Welcome to the CodersOfTheCaribbean wiki!
 - [Meeting Log](https://docs.google.com/document/d/1EKgdvDpg5muCp5eZ6S5hoVs_nvLbY1xZnUqAmzfiQ0E/edit)
 
 [Iteration 2.pdf](https://github.com/WesterfieldCRL/CodersOfTheCaribbean/files/13197084/Iteration.2.pdf)
+[Iteration 3](https://docs.google.com/document/d/1vOCqqCNz79U3xbED1HkHGPtw78zUxL5xMFzDr-BuSkA/edit)
 
 ## Videos
 
