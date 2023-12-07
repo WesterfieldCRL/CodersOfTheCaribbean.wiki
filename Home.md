@@ -13,7 +13,7 @@ Welcome to the CodersOfTheCaribbean wiki!
 ## Links
 - [Trello](https://trello.com/b/fuUffrBv/software-engineering)
 - [Repo](https://github.com/WesterfieldCRL/CodersOfTheCaribbean/)
-- [Iteration 3 with Installing Guide, Manual, Contributions, Meetinglog](https://docs.google.com/document/d/1vOCqqCNz79U3xbED1HkHGPtw78zUxL5xMFzDr-BuSkA/edit)
+- [Iteration 3 with Installation Guide, Manual, Contributions, Meeting log](https://docs.google.com/document/d/1vOCqqCNz79U3xbED1HkHGPtw78zUxL5xMFzDr-BuSkA/edit)
 
 ## Videos
 
